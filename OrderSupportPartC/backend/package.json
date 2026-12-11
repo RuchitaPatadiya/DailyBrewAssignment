@@ -1,0 +1,15 @@
+{
+  "name": "daily-brew-order-support-backend",
+  "version": "1.0.0",
+  "description": "Express API for Daily Brew Part C Order Support internal tool",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/backend.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parse": "^5.6.0",
+    "express": "^4.21.2"
+  }
+}

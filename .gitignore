@@ -1,0 +1,18 @@
+# Secrets
+.env
+.env.*.local
+
+# Node / Vite
+node_modules/
+OrderSupportPartC/frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local runtime state (preserve original CSVs)
+OrderSupportPartC/data/ticket_replies.json
+
+# OS
+.DS_Store
+Thumbs.db
